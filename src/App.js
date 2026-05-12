@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Heart, Home, BookOpen, TrendingUp, Award, User, Plus, Smile, Droplet, Moon, Activity, ChevronRight, Baby, Sparkles, Check, LogOut, Mail, Lock, Trash2 } from 'lucide-react';
+import { Heart, Home, BookOpen, TrendingUp, Award, User, Plus, Smile, Droplet, Moon, Activity, Baby, Sparkles, Check, LogOut, Mail, Lock, Trash2 } from 'lucide-react';
 import { auth, db } from './firebase';
 import { 
   createUserWithEmailAndPassword, 
